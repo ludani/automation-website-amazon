@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react'
+import './CardModal.css'
 
 export default function CardModal({ card, columnId, columns, columnOrder, onClose, onSave, onDelete }) {
   const [title, setTitle] = useState(card.title || '')

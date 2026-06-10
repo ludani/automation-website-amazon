@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react'
+import './AudioRecorder.css'
 
 const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
 const isSupported = !!SpeechRecognition
