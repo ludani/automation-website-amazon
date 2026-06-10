@@ -1,0 +1,13 @@
+.board {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  min-height: calc(100vh - 112px);
+  padding-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .board {
+    flex-direction: column;
+  }
+}

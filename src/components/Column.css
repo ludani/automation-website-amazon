@@ -1,0 +1,190 @@
+.column {
+  flex: 1;
+  min-width: 260px;
+  max-width: 320px;
+  background-color: #e2e8f0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 900px) {
+  .column {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+/* ===== COLUMN HEADER ===== */
+.column-header {
+  padding: 14px 16px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--accent);
+  background-color: #f8fafc;
+}
+
+.column-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.column-accent-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.column-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1e293b;
+  letter-spacing: -0.2px;
+}
+
+.column-count {
+  background-color: var(--accent);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+/* ===== CARDS AREA ===== */
+.column-cards {
+  flex: 1;
+  padding: 10px 10px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 60px;
+  transition: background-color 0.15s ease;
+}
+
+.column-cards--drag-over {
+  background-color: #dde4f0;
+}
+
+/* ===== FOOTER / ADD FORM ===== */
+.column-footer {
+  padding: 8px 10px 12px;
+}
+
+.btn-add-card {
+  width: 100%;
+  background: none;
+  border: 1.5px dashed #94a3b8;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #64748b;
+  font-size: 0.875rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.btn-add-card:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.btn-add-plus {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.add-card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-card-input {
+  width: 100%;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  color: #1e293b;
+  background: white;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.add-card-input:focus {
+  border-color: var(--accent);
+}
+
+.add-card-priority {
+  width: 100%;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  color: #1e293b;
+  background: white;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.add-card-priority:focus {
+  border-color: var(--accent);
+}
+
+.add-card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-add-confirm {
+  flex: 1;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.15s ease;
+}
+
+.btn-add-confirm:hover {
+  opacity: 0.88;
+}
+
+.btn-add-cancel {
+  background: none;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.875rem;
+  color: #64748b;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.btn-add-cancel:hover {
+  border-color: #94a3b8;
+  color: #475569;
+}
